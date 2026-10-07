@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-main ()
+int main ()
 {
     system ("color 0B");
 
@@ -51,5 +51,5 @@ main ()
     else if (totalRuns <= 6){
         cout <<"Tight Bowling From the bowler";
     }
-          
+ return 0;         
 }

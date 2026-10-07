@@ -2,37 +2,49 @@
 
 using namespace std;
 
-main() 
+void sum(float num1,float num2);
+void substract(float num1,float num2);
+void product(float num1,float num2);
+void divide(float num1,float num2);
+
+int main() 
 {
-    double x , y;
+ // system ("cls");
+ // system ("color A4");
+
+    float num1 , num2;
     
     char op ;  
     
-    cout << "Enter Two Numbers : ";
+    cout << "Enter First Numbers : ";
     
-    cin >> x >> y ;
+    cin >> num1;
+
+    cout <<"Enter Second Number : ";
+
+    cin >> num2;
     
-    cout << "Enter an operator (+, -, *, / ):";
+    cout << "Enter an operator (+, -, *, / ): ";
 
     cin >> op;
     
     if (op == '+')
         {
-            cout << "The sum of " << x << " and " << y <<" is " << x+y << "\n";
+            sum(num1 , num2);
         }
     else if (op == '-')
         {
-        cout << "The Difference of " <<x << " and " << y <<" is " << x-y << endl;
+        substract(num1 , num2);
         }
     else if (op == '*')    
     {
-        cout << " The product of " << x <<" and " << y <<" is " << x*y << endl ;
+        product(num1 , num2);
     }
     else if (op == '/')
     {
-        if(y != 0)
+        if(num2 != 0)
             {
-                cout << "The quotient of " << x <<" and " << y << " is " << x/y << endl ;
+                divide(num1 , num2);
             }
         else
             {
@@ -40,9 +52,34 @@ main()
             }
     }
     else 
-
-    
+        {   
         cout <<" Invalid Operator " << endl;
-
-
+        }
+return 0;
 }
+
+void sum(float num1,float num2){
+    cout << "The sum of " << num1 << " and " << num2 <<" is " << num1+num2 << "\n";
+}
+
+void substract(float num1,float num2){
+    cout << "The Difference of " <<num1 << " and " << num2 <<" is " << num1-num2 << endl;
+}
+void product(float num1,float num2){
+    cout << " The product of " << num1 <<" and " << num2 <<" is " << num1*num2 << endl ;
+}
+void divide(float num1,float num2){
+    if(num2 != 0)
+            {
+                cout << "The quotient of " << num1 <<" and " << num2 << " is " << num1/num2 << endl ;
+            }
+        else
+            {
+                cout << " Division By zero is not allowed " << endl;
+            }
+}
+
+
+
+
+
